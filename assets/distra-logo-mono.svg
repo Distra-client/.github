@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Left wing -->
+  <path d="M52 96L24 78C15 72 10 62 8 50L6 33L33 51C36 53 38 56 39 60L52 96Z" fill="currentColor" fill-opacity="0.95"/>
+  <path d="M57 106L29 92C23 89 19 84 17 78L49 97L57 106Z" fill="currentColor" fill-opacity="0.68"/>
+  <!-- Right wing -->
+  <path d="M76 96L104 78C113 72 118 62 120 50L122 33L95 51C92 53 90 56 89 60L76 96Z" fill="currentColor" fill-opacity="0.95"/>
+  <path d="M71 106L99 92C105 89 109 84 111 78L79 97L71 106Z" fill="currentColor" fill-opacity="0.68"/>
+  <!-- Center gem -->
+  <polygon points="64,22 87,60 64,106 41,60" fill="currentColor"/>
+</svg>
