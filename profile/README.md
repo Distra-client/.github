@@ -1,6 +1,14 @@
-# Distra
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Distra-client/.github/main/assets/distra-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Distra-client/.github/main/assets/distra-logo-light.svg">
+    <img alt="Distra" src="https://raw.githubusercontent.com/Distra-client/.github/main/assets/distra-logo-dark.svg" width="96">
+  </picture>
+</p>
 
-Cross-platform Discord client modification suite.
+<h1 align="center">Distra</h1>
+
+<p align="center">Cross-platform Discord client modification suite.</p>
 
 ## Projects
 
